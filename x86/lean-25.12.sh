@@ -111,6 +111,7 @@ rm -rf feeds/luci/applications/luci-app-lucky
 rm -rf feeds/luci/applications/luci-app-filemanager
 rm -rf feeds/luci/applications/luci-app-msd_lite
 rm -rf feeds/luci/applications/luci-app-ssr-plus
+rm -rf package/helloworld/luci-app-ssr-plus
 #rm -rf feeds/luci/applications/luci-app-homeproxy
 rm -rf feeds/luci/applications/luci-app-passwall
 rm -rf feeds/luci/applications/luci-app-nikki
@@ -141,12 +142,6 @@ ln -sf ../../../feeds/packages/net/msd_lite ./package/feeds/packages/msd_lite
 #ln -sf ../../../feeds/packages/net/sing-box ./package/feeds/packages/sing-box
 
 # 添加额外软件包
-#merge_package https://github.com/0118Add/X86-N1-Actions X86-N1-Actions/autocore-arm
-#git clone https://github.com/jerrykuku/lua-maxminddb package/lua-maxminddb
-#git clone https://github.com/0118Add/luci-app-vssr package/luci-app-vssr
-#merge_package https://github.com/0118Add/OP-Packages OP-Packages/luci-app-filetransfer
-#merge_package https://github.com/0118Add/OP-Packages OP-Packages/luci-lib-fs
-#merge_package https://github.com/kiddin9/op-packages op-packages/luci-app-passwall
 #git clone -b main --single-branch https://github.com/Openwrt-Passwall/openwrt-passwall package/passwall
 git clone https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/passwall-packages
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/chinadns-ng
@@ -154,7 +149,7 @@ git clone https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/tcping
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/v2ray-geodata
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/xray-core
-#merge_package https://github.com/kiddin9/op-packages op-packages/luci-app-ssr-plus
+git clone https://github.com/xiaodandaodao/luci-app-ssr-plus package/luci-app-ssr-plus
 #merge_package https://github.com/fw876/helloworld helloworld/luci-app-ssr-plus
 merge_package https://github.com/fw876/helloworld helloworld/dns2tcp
 #merge_package https://github.com/fw876/helloworld helloworld/lua-neturl
