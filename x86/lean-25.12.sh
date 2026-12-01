@@ -109,9 +109,10 @@ rm -rf feeds/luci/applications/luci-app-diskman
 rm -rf feeds/luci/applications/luci-app-dockerman
 rm -rf feeds/luci/applications/luci-app-lucky
 rm -rf feeds/luci/applications/luci-app-filemanager
+rm -rf feeds/luci/applications/luci-app-hqos
 rm -rf feeds/luci/applications/luci-app-msd_lite
 rm -rf feeds/luci/applications/luci-app-ssr-plus
-rm -rf feeds/helloworld/luci-app-ssr-plus
+#rm -rf feeds/helloworld/luci-app-ssr-plus
 #rm -rf feeds/luci/applications/luci-app-homeproxy
 rm -rf feeds/luci/applications/luci-app-passwall
 rm -rf feeds/luci/applications/luci-app-nikki
@@ -149,7 +150,7 @@ git clone https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/tcping
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/v2ray-geodata
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/xray-core
-git clone -b main --depth 1 https://github.com/xiaodandaodao/luci-app-ssr-plus package/luci-app-ssr-plus
+#git clone -b main --depth 1 https://github.com/xiaodandaodao/luci-app-ssr-plus package/luci-app-ssr-plus
 #merge_package https://github.com/fw876/helloworld helloworld/luci-app-ssr-plus
 merge_package https://github.com/fw876/helloworld helloworld/dns2tcp
 #merge_package https://github.com/fw876/helloworld helloworld/lua-neturl
