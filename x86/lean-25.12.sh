@@ -111,7 +111,7 @@ rm -rf feeds/luci/applications/luci-app-lucky
 rm -rf feeds/luci/applications/luci-app-filemanager
 rm -rf feeds/luci/applications/luci-app-msd_lite
 rm -rf feeds/luci/applications/luci-app-ssr-plus
-rm -rf package/helloworld/luci-app-ssr-plus
+rm -rf feeds/helloworld/luci-app-ssr-plus
 #rm -rf feeds/luci/applications/luci-app-homeproxy
 rm -rf feeds/luci/applications/luci-app-passwall
 rm -rf feeds/luci/applications/luci-app-nikki
