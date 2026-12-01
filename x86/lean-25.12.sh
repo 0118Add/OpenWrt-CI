@@ -149,7 +149,7 @@ git clone https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/tcping
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/v2ray-geodata
 #merge_package https://github.com/Openwrt-Passwall/openwrt-passwall-packages openwrt-passwall-packages/xray-core
-git clone https://github.com/xiaodandaodao/luci-app-ssr-plus package/luci-app-ssr-plus
+git clone -b main --depth 1 https://github.com/xiaodandaodao/luci-app-ssr-plus package/luci-app-ssr-plus
 #merge_package https://github.com/fw876/helloworld helloworld/luci-app-ssr-plus
 merge_package https://github.com/fw876/helloworld helloworld/dns2tcp
 #merge_package https://github.com/fw876/helloworld helloworld/lua-neturl
