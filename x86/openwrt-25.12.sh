@@ -80,7 +80,7 @@ git clone https://github.com/sbwml/default-settings package/default-settings
 git clone -b dev --depth 1 https://github.com/vernesong/OpenClash package/OpenClash
 
 # NaiLink
-git clone -b main --depth 1 https://github.com/slobys/NaiLink package/NaiLink
+git clone --recurse-submodules https://github.com/slobys/NaiLink package/NaiLink
 
 # Shared for PassWall and ShadowsocksR Plus+
 rm -rf feeds/packages/net/{xray-core,sing-box,v2ray-geodata}
