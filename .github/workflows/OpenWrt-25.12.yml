@@ -25,7 +25,7 @@ env:
 
 jobs:
   Build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     
     steps:
     - name: Checkout
@@ -42,7 +42,7 @@ jobs:
       run: |
         sudo -E apt-get -qq update
         sudo /bin/bash -c "$(curl -sL https://git.io/vokNn)"
-        sudo -E apt-get -y install dos2unix dwarves quilt npm jq rename $(cat $GITHUB_WORKSPACE/depends-ubuntu-2404)
+        sudo -E apt-get -y install dos2unix dwarves quilt npm jq rename $(cat $GITHUB_WORKSPACE/depends-ubuntu-latest)
         sudo -E npm install -g pnpm
         pip3 install --user -U pylibfdt --break-system-packages
         sudo -E apt-get -qq autoremove --purge
