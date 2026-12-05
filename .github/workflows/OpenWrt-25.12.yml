@@ -13,7 +13,7 @@ on:
 
 env:
   REPO_URL: https://github.com/openwrt/openwrt
-  REPO_BRANCH: v25.12.5
+  REPO_BRANCH: v25.12.6
   CONFIG_FILE: x86/openwrt-25.12.config
   DIY_P1_SH: x86/openwrt-25.12.sh
   DIY_P2_SH: diy-part2.sh
