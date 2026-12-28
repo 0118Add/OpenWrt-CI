@@ -215,6 +215,7 @@ if [ -f "$BUILD_PATH" ]; then
   bash "$BUILD_PATH"
 fi
 
+rm -rf package/dae-packages/vmlinux-btf
 # 适配 QiuSimons/FlowCone 的自动化编译修复
 
 export RUSTUP_HOME="/tmp/rustup"
